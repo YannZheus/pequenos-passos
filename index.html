@@ -78,6 +78,17 @@ details{background:#fff;border-radius:18px;padding:15px 18px;margin-bottom:10px;
 footer{text-align:center;font-size:12.5px;color:#9a93a8;padding:30px 18px 110px}
 .dock{position:fixed;left:0;right:0;bottom:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,251,244,.94);backdrop-filter:blur(8px);border-top:1px solid #F0E6DA;transform:translateY(110%);transition:transform .25s;z-index:30}.dock.on{transform:none}.dock .btn{max-width:540px;margin:0 auto;font-size:18px;padding:15px}
 .bg-mint{background:#F1FAF6}.bg-sky{background:#F1F7FD}.bg-peach{background:#FFF3EC}
+.ov{position:fixed;inset:0;background:rgba(61,58,75,.55);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}.ov.on{display:flex}
+.pop{background:var(--bg);border-radius:26px;max-width:420px;width:100%;max-height:92vh;overflow:auto;padding:24px 20px 18px;position:relative;box-shadow:0 24px 60px rgba(0,0,0,.3);animation:popin .35s cubic-bezier(.2,1.4,.4,1)}
+@keyframes popin{from{transform:scale(.85);opacity:0}to{transform:scale(1);opacity:1}}
+.pop .x{position:absolute;top:10px;right:14px;font:600 26px Fredoka;color:var(--soft);background:none;border:0;cursor:pointer}
+.pop .pk{display:inline-block;background:var(--butter);font:800 12px Nunito;letter-spacing:1.5px;padding:5px 12px;border-radius:20px;text-transform:uppercase}
+.pop h3{font:600 25px Fredoka;margin:10px 0 6px;line-height:1.15}.pop h3 em{font-style:normal;color:var(--pink)}
+.pop .sub{font-size:15px;color:var(--soft);margin-bottom:12px}
+.pop .thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}.pop .thumbs img{width:100%;border-radius:10px;border:3px solid #fff;box-shadow:0 6px 14px rgba(0,0,0,.12)}
+.pop ul{list-style:none;margin:0 0 14px;padding:0}.pop li{font-size:15px;padding:6px 0;border-bottom:1px dashed #EEE2D4}.pop li b{color:var(--ink)}
+.pop .cmp{display:flex;justify-content:space-between;align-items:center;background:#fff;border-radius:16px;padding:10px 14px;margin-bottom:12px;font-size:14px;color:var(--soft)}.pop .cmp b{font:600 22px Fredoka;color:var(--pink)}
+.pop .btn{display:block;text-align:center;width:100%}.pop .no{display:block;text-align:center;margin-top:10px;font-size:14px;color:var(--soft);text-decoration:underline}
 </style>
 <!-- Meta Pixel -->
 <script>var PIXEL_ID='2224738771455298';if(/^\d+$/.test(PIXEL_ID)){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init',PIXEL_ID);fbq('track','PageView');fbq('track','ViewContent',{content_name:'pequenos_passos',value:9.70,currency:'BRL'});}</script>
@@ -255,6 +266,22 @@ footer{text-align:center;font-size:12.5px;color:#9a93a8;padding:30px 18px 110px}
 
 <footer>© 2026 Pequenos Passos. Todos os direitos reservados.<br>Pagamento processado com segurança pela Cakto. Este site não é afiliado ao Facebook ou à Meta.<br>Material educativo. Não substitui o acompanhamento de profissionais de saúde.</footer>
 
+<div class="ov" id="up"><div class="pop" role="dialog" aria-modal="true">
+<button class="x" aria-label="Fechar" onclick="document.getElementById('up').classList.remove('on')">×</button>
+<span class="pk">🎁 Espera!</span>
+<h3>Por <em>R$ 18,20 a mais</em> você leva o Completo</h3>
+<p class="sub">O mesmo planner de estímulo, e mais 3 materiais prontos para imprimir e usar com o seu filho:</p>
+<div class="thumbs"><img src="img/p-at-p001.webp" alt="Atividades para Imprimir"><img src="img/p-ro-p001.webp" alt="Rotina Visual"><img src="img/p-pa-p001.webp" alt="Primeiras Palavras"></div>
+<ul>
+<li>✏️ <b>Atividades para Imprimir</b>: 74 folhas de traçado, letras, números e labirintos</li>
+<li>🗓️ <b>Rotina Visual</b>: 36 cartões, quadro de rotina, estrelinhas e emoções</li>
+<li>🗣️ <b>Primeiras Palavras</b>: 120 cartões ilustrados para estimular a fala</li>
+<li>👣 <b>Planner de estímulo completo</b> de 0 a 6 anos, igual ao Básico</li>
+</ul>
+<div class="cmp"><span>Básico R$ 9,70<br>só o planner</span><span>Completo<br><b>R$ 27,90</b></span></div>
+<a class="btn g" id="upYes" href="#">QUERO O COMPLETO</a>
+<a class="no" id="upNo" href="#">Não, quero só o planner por R$ 9,70</a>
+</div></div>
 <div class="dock" id="dock"><a class="btn" href="#planos">QUERO MEU PLANNER</a></div>
 
 <script>
@@ -263,9 +290,14 @@ footer{text-align:center;font-size:12.5px;color:#9a93a8;padding:30px 18px 110px}
   var VAL={basico:9.70,completo:27.90};
   var qs=location.search.replace(/^\?/,'');
   function fb(){try{if(window.fbq)fbq.apply(null,arguments)}catch(e){}}
+  (function(){var y=document.getElementById('upYes'),n=document.getElementById('upNo');y.href=CK.completo+(qs?'?'+qs:'');n.href=CK.basico+(qs?'?'+qs:'');
+    y.addEventListener('click',function(){fb('trackCustom','CliqueCheckout',{plano:'completo',origem:'popup',value:VAL.completo,currency:'BRL'})});
+    n.addEventListener('click',function(){fb('trackCustom','CliqueCheckout',{plano:'basico',origem:'popup',value:VAL.basico,currency:'BRL'})});
+    document.getElementById('up').addEventListener('click',function(e){if(e.target.id==='up')this.classList.remove('on')});})();
   document.querySelectorAll('a[data-ck]').forEach(function(a){
     var k=a.getAttribute('data-ck');a.href=CK[k]+(qs?'?'+qs:'');
-    a.addEventListener('click',function(){fb('trackCustom','CliqueCheckout',{plano:k,value:VAL[k],currency:'BRL'})}); // InitiateCheckout padrão fica só com a Cakto (evita duplicado)
+    a.addEventListener('click',function(){fb('trackCustom','CliqueCheckout',{plano:k,value:VAL[k],currency:'BRL'})});
+    if(k==='basico'){a.addEventListener('click',function(e){if(window.__upShown)return;e.preventDefault();e.stopImmediatePropagation();window.__upShown=1;document.getElementById('up').classList.add('on');fb('trackCustom','PopupUpgrade',{})},true);} // InitiateCheckout padrão fica só com a Cakto (evita duplicado)
   });
   var dock=document.getElementById('dock'),pl=document.getElementById('planos');
   window.addEventListener('scroll',function(){var r=pl.getBoundingClientRect();dock.classList.toggle('on',window.scrollY>700&&(r.top>window.innerHeight||r.bottom<0))},{passive:true});
