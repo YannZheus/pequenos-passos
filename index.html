@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pequenos Passos · Planner de Estímulo de 0 a 6 anos</title>
+<meta name="description" content="Agenda de estímulo pronta para cada fase do seu filho, de 0 a 6 anos: 300 brincadeiras com coisas de casa e checklist de desenvolvimento.">
+<meta property="og:title" content="Pequenos Passos · Planner de Estímulo de 0 a 6 anos">
+<meta property="og:image" content="img/hero.jpg">
+<link rel="preload" href="fonts/fredoka-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Fredoka;src:url(fonts/fredoka-latin-500-normal.woff2) format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:Fredoka;src:url(fonts/fredoka-latin-600-normal.woff2) format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:Nunito;src:url(fonts/nunito-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Nunito;src:url(fonts/nunito-latin-700-normal.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:Nunito;src:url(fonts/nunito-latin-800-normal.woff2) format('woff2');font-weight:800;font-display:swap}
+:root{--ink:#3D3A4B;--soft:#6a6479;--bg:#FFFBF4;--peach:#F6C9B5;--peach2:#F4A261;--mint:#C9E4C5;--mint2:#4CB79A;--sky:#B9DCF2;--sky2:#5AA9E6;--butter:#F9DDA4;--lilac:#D9CCF0;--pink:#E76F8A}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Nunito,system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:17px;line-height:1.5;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+h1,h2,h3,.f{font-family:Fredoka,system-ui,sans-serif;font-weight:600;line-height:1.12}
+.w{max-width:560px;margin:0 auto;padding:0 18px}
+.top{background:var(--pink);color:#fff;text-align:center;font:600 14px Fredoka;padding:9px 12px;position:sticky;top:0;z-index:20}
+section{padding:46px 0}
+.kick{display:inline-block;font:800 12.5px Nunito;letter-spacing:2px;text-transform:uppercase;color:var(--pink);margin-bottom:8px}
+h2{font-size:30px;margin-bottom:14px}h2 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--soft);font-size:17px}
+/* hero */
+.hero{text-align:center;padding:26px 0 40px;background:radial-gradient(circle at 12% 8%,#FDE3D6 0,transparent 38%),radial-gradient(circle at 92% 30%,#DDF0DA 0,transparent 35%),radial-gradient(circle at 20% 92%,#DDEEFB 0,transparent 35%)}
+.pill{display:inline-block;background:#fff;border:2px solid #F3E6DA;border-radius:40px;padding:7px 14px;font:600 13.5px Fredoka;margin-bottom:14px}
+.hero h1{font-size:36px;margin-bottom:12px}.hero h1 em{font-style:normal;color:var(--pink)}
+.hero p.sub{color:var(--soft);font-size:17.5px;margin-bottom:18px}
+.hero .ph{border-radius:28px;overflow:hidden;box-shadow:0 14px 30px rgba(61,58,75,.14);margin-bottom:20px;position:relative;aspect-ratio:4/5;background:#f3ebe1}
+.hero .ph img{width:100%;height:100%;object-fit:cover}
+.hero .ph .stk{position:absolute;left:12px;bottom:12px;background:#fff;border-radius:18px;padding:8px 12px;font:600 14px Fredoka;box-shadow:0 6px 14px rgba(0,0,0,.12)}
+.price{margin:6px 0 14px}.price small{display:block;font:800 12.5px Nunito;letter-spacing:2px;color:var(--soft)}.price b{font:600 54px Fredoka;color:var(--mint2)}.price b sup{font-size:22px;vertical-align:28px;margin-right:3px}
+.checks{list-style:none;display:grid;gap:8px;margin:0 0 18px;text-align:left}
+.checks li{background:#fff;border-radius:14px;padding:11px 14px;font-weight:700;font-size:15.5px;border:1.5px solid #F3E9DE}.checks li:before{content:'✓';color:var(--mint2);font-weight:800;margin-right:8px}
+.btn{display:block;width:100%;text-align:center;background:linear-gradient(180deg,#FF8FA6,#E76F8A);color:#fff;font:600 20px Fredoka;padding:18px 14px;border-radius:20px;text-decoration:none;box-shadow:0 6px 0 #C24F6B,0 12px 24px rgba(231,111,138,.3);letter-spacing:.3px}
+.btn:active{transform:translateY(3px);box-shadow:0 3px 0 #C24F6B}
+.btn.g{background:linear-gradient(180deg,#6FD0B3,#4CB79A);box-shadow:0 6px 0 #33917A,0 12px 24px rgba(76,183,154,.3)}
+.btn.o{background:#fff;color:var(--ink);box-shadow:0 5px 0 #E2D8CC;border:2px solid #E2D8CC;font-size:17px}
+.safe{font-size:13.5px;color:var(--soft);margin-top:12px;text-align:center}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:20px}.stats div{background:#fff;border-radius:18px;padding:12px 6px;text-align:center;border:1.5px solid #F3E9DE}.stats b{display:block;font:600 24px Fredoka;color:var(--pink)}.stats span{font-size:12.5px;color:var(--soft)}
+/* dor */
+.x{list-style:none;display:grid;gap:9px;margin:16px 0}.x li{background:#FFF0F2;border:1.5px solid #FAD3DB;border-radius:16px;padding:12px 14px;font-size:16px}.x li:before{content:'✗';color:#D94B6A;font-weight:800;margin-right:9px}
+.truth{background:#fff;border-left:6px solid var(--peach2);border-radius:16px;padding:16px 18px;font-size:16.5px}
+/* passos */
+.tl{display:grid;gap:12px;margin-top:16px}.tl div{display:grid;grid-template-columns:54px 1fr;gap:12px;background:#fff;border-radius:20px;padding:14px;align-items:center;border:1.5px solid #F3E9DE}.tl i{font-style:normal;width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px}.tl h3{font-size:18px}.tl p{font-size:15px;color:var(--soft)}
+/* carrossel */
+.car{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 18px 16px;margin:0 -18px;-webkit-overflow-scrolling:touch}.car::-webkit-scrollbar{display:none}
+.car figure{flex:0 0 72%;scroll-snap-align:center;background:#fff;border-radius:20px;padding:10px;box-shadow:0 8px 20px rgba(61,58,75,.08)}.car img{border-radius:12px;aspect-ratio:794/1123;object-fit:cover;width:100%;background:#f6efe6}.car figcaption{font:600 15px Fredoka;margin-top:8px;text-align:center}.car figcaption small{display:block;font:400 13px Nunito;color:var(--soft)}
+.hint{text-align:center;font-size:13px;color:var(--soft)}
+/* faixas */
+.fx{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:14px}.fx div{border-radius:16px;padding:10px 12px;font:600 16px Fredoka;display:flex;align-items:center;gap:8px}.fx span{font-size:24px}
+/* areas marquee */
+.mq{overflow:hidden;margin:16px -18px 0;mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}.mq div{display:flex;gap:10px;width:max-content;animation:mq 28s linear infinite}.mq span{background:#fff;border:1.5px solid #F3E9DE;border-radius:40px;padding:9px 16px;font:600 15px Fredoka;white-space:nowrap}@keyframes mq{to{transform:translateX(-50%)}}
+/* fotos */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}.duo img{border-radius:20px;aspect-ratio:4/5;object-fit:cover;width:100%;background:#f3ebe1}
+.dev{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}.dev div{background:#fff;border-radius:18px;padding:14px 6px;text-align:center;border:1.5px solid #F3E9DE;font:600 15px Fredoka}.dev span{display:block;font-size:30px;margin-bottom:4px}
+/* bonus */
+.bn{display:grid;gap:12px;margin-top:16px}.bn div{display:grid;grid-template-columns:96px 1fr;gap:14px;background:#fff;border-radius:20px;padding:12px;align-items:center;border:1.5px solid #F3E9DE}.bn img{border-radius:10px;box-shadow:0 4px 10px rgba(0,0,0,.08)}.bn h3{font-size:18px}.bn p{font-size:14.5px;color:var(--soft)}.bn em{font-style:normal;font:800 12px Nunito;color:var(--mint2);letter-spacing:1px;text-transform:uppercase}
+.trust{background:#fff;border-radius:22px;padding:18px;display:grid;gap:10px;border:1.5px solid #F3E9DE;margin-top:16px}.trust p{font-size:15.5px}.trust b{font-family:Fredoka;font-weight:600}
+/* planos */
+.plans{display:grid;gap:18px;margin-top:18px}
+.plan{background:#fff;border-radius:26px;padding:22px 20px;border:2px solid #EFE4D8;position:relative}
+.plan.top{border:3px solid var(--pink);box-shadow:0 16px 34px rgba(231,111,138,.18)}
+.plan .tag{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:var(--pink);color:#fff;font:600 14px Fredoka;padding:6px 16px;border-radius:30px;white-space:nowrap}
+.plan h3{font-size:24px;text-align:center}.plan .d{text-align:center;color:var(--soft);font-size:15px;margin-bottom:6px}
+.plan .pr{text-align:center;font:600 50px Fredoka;color:var(--ink);margin:6px 0 4px}.plan .pr sup{font-size:20px;vertical-align:24px;margin-right:2px}.plan.top .pr{color:var(--pink)}
+.plan .ps{text-align:center;font-size:13.5px;color:var(--soft);margin-bottom:14px}
+.plan ul{list-style:none;display:grid;gap:7px;margin-bottom:18px}.plan li{font-size:15.5px;padding-left:26px;position:relative}.plan li:before{content:'✓';position:absolute;left:0;color:var(--mint2);font-weight:800}.plan li.no{color:#b3adbd;text-decoration:line-through}.plan li.no:before{content:'✗';color:#d8b3bd}
+.seals{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--soft);margin-top:12px}
+.gar{background:linear-gradient(135deg,#E8F6F1,#FDF4E3);border-radius:26px;padding:24px 20px;text-align:center}.gar .em{font-size:52px}.gar h2{margin:6px 0 8px}
+details{background:#fff;border-radius:18px;padding:15px 18px;margin-bottom:10px;border:1.5px solid #F3E9DE}summary{font:600 17px Fredoka;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:10px}summary:after{content:'+';color:var(--pink);font-size:22px;line-height:1}details[open] summary:after{content:'–'}details p{font-size:15.5px;color:var(--soft);margin-top:8px}
+.last{text-align:center;background:#FDE9E1;border-radius:30px;padding:30px 20px}
+footer{text-align:center;font-size:12.5px;color:#9a93a8;padding:30px 18px 110px}
+.dock{position:fixed;left:0;right:0;bottom:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,251,244,.94);backdrop-filter:blur(8px);border-top:1px solid #F0E6DA;transform:translateY(110%);transition:transform .25s;z-index:30}.dock.on{transform:none}.dock .btn{max-width:540px;margin:0 auto;font-size:18px;padding:15px}
+.bg-mint{background:#F1FAF6}.bg-sky{background:#F1F7FD}.bg-peach{background:#FFF3EC}
+</style>
+<!-- Meta Pixel -->
+<script>var PIXEL_ID='';if(/^\d+$/.test(PIXEL_ID)){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init',PIXEL_ID);fbq('track','PageView');fbq('track','ViewContent',{content_name:'pequenos_passos',value:9.70,currency:'BRL'});}</script>
+<script src="https://cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-subids async defer></script>
+</head>
+<body>
+<div class="top">👣 Acesso imediato no seu e-mail · celular, tablet ou impresso</div>
+
+<header class="hero"><div class="w">
+  <div class="pill">🧸 PLANNER PEQUENOS PASSOS · 0 A 6 ANOS</div>
+  <h1>O que fazer com seu filho <em>hoje</em>, pronto para cada fase de 0 a 6 anos</h1>
+  <p class="sub">Uma agenda de estímulo com 300 brincadeiras simples, feitas com coisas que você já tem em casa, e um checklist para acompanhar o desenvolvimento.</p>
+  <div class="ph"><img src="img/hero.jpg" alt="Mãe brincando com o filho no tapete da sala" fetchpriority="high"><div class="stk">⏱️ 10 minutos por dia</div></div>
+  <div class="price"><small>PLANO BÁSICO A PARTIR DE</small><b><sup>R$</sup>9,70</b></div>
+  <ul class="checks">
+    <li>10 faixas de idade, do recém-nascido aos 6 anos</li>
+    <li>Agenda pronta: 4 semanas por fase, 3 brincadeiras por dia</li>
+    <li>Checklist do desenvolvimento ao fim de cada fase</li>
+    <li>Brincadeiras sem tela, com materiais de casa</li>
+  </ul>
+  <a class="btn" href="#planos">QUERO MEU PLANNER</a>
+  <p class="safe">🔒 Pagamento único · Acesso na hora no seu e-mail</p>
+  <div class="stats"><div><b>300</b><span>brincadeiras</span></div><div><b>10</b><span>faixas de idade</span></div><div><b>7 dias</b><span>de garantia</span></div></div>
+</div></header>
+
+<section><div class="w">
+  <span class="kick">Seja sincera</span>
+  <h2>O seu dia com as crianças anda <em>assim</em>?</h2>
+  <ul class="x">
+    <li>Você quer brincar, mas dá branco: "o que eu faço com ele hoje?"</li>
+    <li>A tela acaba virando a babá porque falta ideia e falta energia</li>
+    <li>Você fica em dúvida se ele está se desenvolvendo no tempo certo</li>
+    <li>Vê ideias soltas na internet, mas nada organizado para a idade dele</li>
+  </ul>
+  <div class="truth">A verdade é que <b>a criança não precisa de brinquedo caro nem de horas de atividade.</b> Precisa de você presente alguns minutos por dia, com a brincadeira certa para a fase dela. É isso que o planner entrega pronto.</div>
+</div></section>
+
+<section class="bg-mint"><div class="w">
+  <span class="kick">Como funciona</span>
+  <h2>Abriu, achou a idade, brincou</h2>
+  <div class="tl">
+    <div><i style="background:var(--peach)">🔎</i><span><h3>Escolha a fase</h3><p>Toque na idade do seu filho no índice. São 10 faixas de 0 a 6 anos.</p></span></div>
+    <div><i style="background:var(--butter)">🗓️</i><span><h3>Siga a agenda do dia</h3><p>3 brincadeiras por dia, de áreas diferentes. Imprima a semana e cole na geladeira, ou abra no celular.</p></span></div>
+    <div><i style="background:var(--sky)">📋</i><span><h3>Veja como fazer</h3><p>Cada brincadeira tem o passo a passo em poucas linhas e o material de casa que você vai usar.</p></span></div>
+    <div><i style="background:var(--lilac)">✅</i><span><h3>Marque o checklist</h3><p>No fim da fase, marque o que ele já faz e leve na consulta com o pediatra.</p></span></div>
+  </div>
+</div></section>
+
+<section><div class="w">
+  <span class="kick">Por dentro do planner</span>
+  <h2>O que você vai receber</h2>
+  <p class="lead">108 páginas coloridas, com índice e abas clicáveis. Estas são páginas reais do planner:</p>
+  <div class="car" style="margin-top:14px">
+    <figure><img src="img/p-p001.webp" alt="Capa do planner" loading="lazy"><figcaption>Capa<small>com espaço para o nome</small></figcaption></figure>
+    <figure><img src="img/p-p012.webp" alt="Agenda da semana" loading="lazy"><figcaption>Agenda da semana<small>3 brincadeiras por dia</small></figcaption></figure>
+    <figure><img src="img/p-p007.webp" alt="Fichas das brincadeiras" loading="lazy"><figcaption>Fichas das brincadeiras<small>como fazer e o material</small></figcaption></figure>
+    <figure><img src="img/p-p014.webp" alt="Checklist do desenvolvimento" loading="lazy"><figcaption>Checklist do desenvolvimento<small>no fim de cada fase</small></figcaption></figure>
+    <figure><img src="img/p-p003.webp" alt="Índice" loading="lazy"><figcaption>Índice clicável<small>vá direto para a idade</small></figcaption></figure>
+    <figure><img src="img/p-p016.webp" alt="Cartões de contraste" loading="lazy"><figcaption>Cartões de contraste<small>para os primeiros meses</small></figcaption></figure>
+  </div>
+  <p class="hint">👉 arraste para o lado</p>
+  <div class="fx">
+    <div style="background:#FDE3D6"><span>🐣</span>0 a 3 meses</div><div style="background:#FCEFCF"><span>🐥</span>3 a 6 meses</div>
+    <div style="background:#E1F1DF"><span>🐤</span>6 a 9 meses</div><div style="background:#DDEEFB"><span>🐰</span>9 a 12 meses</div>
+    <div style="background:#ECE5F8"><span>🐻</span>12 a 18 meses</div><div style="background:#FBE1E7"><span>🐼</span>18 a 24 meses</div>
+    <div style="background:#FFEBD3"><span>🦊</span>2 a 3 anos</div><div style="background:#DCF1EB"><span>🐯</span>3 a 4 anos</div>
+    <div style="background:#E5EAF9"><span>🦁</span>4 a 5 anos</div><div style="background:#F8E6D6"><span>🦒</span>5 a 6 anos</div>
+  </div>
+  <div class="mq"><div><span>🤸 Corpo em movimento</span><span>✋ Mãozinhas</span><span>💬 Fala e linguagem</span><span>🧩 Pensar e descobrir</span><span>💛 Emoções e autonomia</span><span>🌈 Sentidos</span><span>🤸 Corpo em movimento</span><span>✋ Mãozinhas</span><span>💬 Fala e linguagem</span><span>🧩 Pensar e descobrir</span><span>💛 Emoções e autonomia</span><span>🌈 Sentidos</span></div></div>
+  <p class="hint" style="margin-top:10px">As 6 áreas do desenvolvimento em todas as fases</p>
+</div></section>
+
+<section class="bg-sky"><div class="w">
+  <span class="kick">Sem complicação</span>
+  <h2>Funciona do jeito que for melhor para você</h2>
+  <div class="dev"><div><span>📱</span>Celular</div><div><span>📲</span>Tablet</div><div><span>🖨️</span>Impresso</div></div>
+  <div class="duo"><img src="img/geladeira.jpg" alt="Agenda da semana na geladeira" loading="lazy"><img src="img/bebe.jpg" alt="Bebê no tempo de barriguinha com cartão de contraste" loading="lazy"></div>
+  <p class="lead" style="margin-top:14px">O PDF tem índice e abas que você toca para pular direto para a idade. Para imprimir, escolha só as páginas da fase atual, em A4.</p>
+</div></section>
+
+<section><div class="w">
+  <span class="kick">E não para por aí</span>
+  <h2>No Plano Completo você leva <em>mais 3 materiais</em></h2>
+  <p class="lead">Para os dias de chuva, para a rotina e para a fala.</p>
+  <div class="bn">
+    <div><img src="img/p-at-p001.webp" alt="" loading="lazy"><span><em>Extra 1</em><h3>Atividades para Imprimir</h3><p>74 folhas de traçado, letras de A a Z, números, labirintos, contagem e atenção para 2 a 6 anos.</p></span></div>
+    <div><img src="img/p-ro-p001.webp" alt="" loading="lazy"><span><em>Extra 2</em><h3>Rotina Visual</h3><p>36 cartões ilustrados, quadro manhã, tarde e noite, quadro de estrelinhas e termômetro das emoções.</p></span></div>
+    <div><img src="img/p-pa-p001.webp" alt="" loading="lazy"><span><em>Extra 3</em><h3>120 Cartões de Primeiras Palavras</h3><p>Animais, comidas, casa, corpo, roupas, transportes e mais, para nomear, apontar e conversar.</p></span></div>
+  </div>
+  <div class="duo"><img src="img/tracado.jpg" alt="Menina fazendo atividade de traçado" loading="lazy"><img src="img/rotina.jpg" alt="Menino apontando os cartões de rotina" loading="lazy"></div>
+</div></section>
+
+<section class="bg-peach"><div class="w">
+  <span class="kick">Feito com cuidado</span>
+  <h2>Baseado em quem entende de desenvolvimento infantil</h2>
+  <div class="trust">
+    <p>📘 <b>Marcos de cada idade</b> organizados a partir da Caderneta da Criança do Ministério da Saúde e dos marcos do desenvolvimento do CDC.</p>
+    <p>📵 <b>Telas na medida certa:</b> segue a recomendação da Sociedade Brasileira de Pediatria de evitar telas antes dos 2 anos.</p>
+    <p>🛟 <b>Segurança em primeiro lugar:</b> cada fase traz cuidados com engasgo, sono e supervisão.</p>
+    <p>🩺 Material educativo para pais. <b>Não substitui o pediatra</b>: ajuda você a observar e a conversar com ele.</p>
+  </div>
+  <div class="duo"><img src="img/pai.jpg" alt="Pai lendo para o filho" loading="lazy"><img src="img/massinha.jpg" alt="Mãe e filho fazendo massinha caseira" loading="lazy"></div>
+</div></section>
+
+<section id="planos"><div class="w">
+  <span class="kick">Escolha seu plano</span>
+  <h2>Comece hoje</h2>
+  <div class="plans">
+    <div class="plan top">
+      <div class="tag">⭐ MAIS ESCOLHIDO</div>
+      <h3>Plano Completo</h3>
+      <p class="d">Planner + 3 materiais extras</p>
+      <div class="pr"><sup>R$</sup>27,90</div>
+      <p class="ps">pagamento único · acesso vitalício</p>
+      <ul>
+        <li>Planner de estímulo de 0 a 6 anos (108 páginas)</li>
+        <li>300 brincadeiras com passo a passo</li>
+        <li>Agenda de 4 semanas para cada fase</li>
+        <li>Checklist do desenvolvimento</li>
+        <li><b>Atividades para Imprimir</b> (74 folhas)</li>
+        <li><b>Rotina Visual</b> com quadro de estrelinhas</li>
+        <li><b>120 Cartões de Primeiras Palavras</b></li>
+        <li>Acesso vitalício no seu e-mail</li>
+      </ul>
+      <a class="btn g" data-ck="completo" href="#">QUERO O COMPLETO</a>
+      <div class="seals"><span>🔒 Compra segura</span><span>♾️ Vitalício</span><span>🛡️ 7 dias de garantia</span></div>
+    </div>
+    <div class="plan">
+      <h3>Plano Básico</h3>
+      <p class="d">Só o planner</p>
+      <div class="pr"><sup>R$</sup>9,70</div>
+      <p class="ps">pagamento único</p>
+      <ul>
+        <li>Planner de estímulo de 0 a 6 anos (108 páginas)</li>
+        <li>300 brincadeiras com passo a passo</li>
+        <li>Agenda de 4 semanas para cada fase</li>
+        <li>Checklist do desenvolvimento</li>
+        <li class="no">Atividades para Imprimir</li>
+        <li class="no">Rotina Visual</li>
+        <li class="no">Cartões de Primeiras Palavras</li>
+      </ul>
+      <a class="btn o" data-ck="basico" href="#">QUERO SÓ O PLANNER</a>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="w"><div class="gar">
+  <div class="em">🛡️</div>
+  <h2>Risco zero</h2>
+  <p>Se em 7 dias você achar que não valeu, devolvemos 100% do seu dinheiro. É só responder o e-mail da compra.</p>
+</div></div></section>
+
+<section style="padding-top:10px"><div class="w">
+  <span class="kick">Dúvidas</span>
+  <h2>Perguntas frequentes</h2>
+  <details><summary>Como eu recebo o planner?</summary><p>Logo depois do pagamento aprovado, chega no seu e-mail o link para baixar os arquivos em PDF. No Pix a aprovação é na hora.</p></details>
+  <details><summary>Serve para a idade do meu filho?</summary><p>Sim, se ele tem de 0 a 6 anos. São 10 faixas de idade e você usa a da fase atual. Quando ele crescer, é só passar para a próxima.</p></details>
+  <details><summary>Preciso imprimir?</summary><p>Não. Dá para usar no celular ou no tablet, com índice clicável. Se preferir, imprima só a semana da agenda e cole na geladeira.</p></details>
+  <details><summary>Preciso comprar materiais?</summary><p>Não. As brincadeiras usam coisas comuns de casa: panos, potes, colheres, almofadas, papel e giz.</p></details>
+  <details><summary>Quanto tempo por dia?</summary><p>Para bebês, de 2 a 5 minutos por brincadeira, algumas vezes ao dia. Para os maiores, de 10 a 20 minutos. Pouco e todo dia funciona melhor.</p></details>
+  <details><summary>Tenho mais de um filho, posso usar com os dois?</summary><p>Pode. O planner é seu e vale para todas as idades de 0 a 6 anos.</p></details>
+  <details><summary>Substitui o pediatra?</summary><p>Não. É um material educativo para os pais. O checklist ajuda você a observar e a levar perguntas para a consulta.</p></details>
+  <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. Se não gostar, devolvemos 100% do valor.</p></details>
+</div></section>
+
+<section><div class="w"><div class="last">
+  <span class="kick">Última chamada</span>
+  <h2>Amanhã pode ser o primeiro dia sem "o que eu faço com ele?"</h2>
+  <p class="lead" style="margin-bottom:18px">Comece hoje por R$ 9,70, ou leve tudo por R$ 27,90.</p>
+  <a class="btn" href="#planos">GARANTIR MEU PLANNER AGORA</a>
+  <p class="safe">Acesso imediato · Pagamento único · 7 dias de garantia</p>
+</div></div></section>
+
+<footer>© 2026 Pequenos Passos. Todos os direitos reservados.<br>Pagamento processado com segurança pela Cakto. Este site não é afiliado ao Facebook ou à Meta.<br>Material educativo. Não substitui o acompanhamento de profissionais de saúde.</footer>
+
+<div class="dock" id="dock"><a class="btn" href="#planos">QUERO MEU PLANNER</a></div>
+
+<script>
+(function(){
+  var CK={basico:'https://pay.cakto.com.br/4j7cfbe_1431241',completo:'https://pay.cakto.com.br/3yasosj_1431242'};
+  var VAL={basico:9.70,completo:27.90};
+  var qs=location.search.replace(/^\?/,'');
+  function fb(){try{if(window.fbq)fbq.apply(null,arguments)}catch(e){}}
+  document.querySelectorAll('a[data-ck]').forEach(function(a){
+    var k=a.getAttribute('data-ck');a.href=CK[k]+(qs?'?'+qs:'');
+    a.addEventListener('click',function(){fb('trackCustom','CliqueCheckout',{plano:k,value:VAL[k],currency:'BRL'})}); // InitiateCheckout padrão fica só com a Cakto (evita duplicado)
+  });
+  var dock=document.getElementById('dock'),pl=document.getElementById('planos');
+  window.addEventListener('scroll',function(){var r=pl.getBoundingClientRect();dock.classList.toggle('on',window.scrollY>700&&(r.top>window.innerHeight||r.bottom<0))},{passive:true});
+})();
+</script>
+<script>
+// guarda o fbclid da 1a visita (7 dias) e devolve aos links da Cakto quando a pessoa volta sem clicar no anuncio
+(function(){try{
+  var K='fbclid_1a'+location.pathname,D=7*864e5,now=Date.now(),f=new URLSearchParams(location.search).get('fbclid');
+  if(f){localStorage.setItem(K,JSON.stringify({v:f,t:now}))}
+  else{var s=JSON.parse(localStorage.getItem(K)||'null');if(s&&now-s.t<D)f=s.v;
+    if(!f){var m=document.cookie.match(/(?:^|; )_fbc=fb\.\d+\.(\d+)\.([^;]+)/);if(m&&now-(+m[1])<D)f=decodeURIComponent(m[2])}}
+  if(!f)return;
+  function fix(a){try{var u=new URL(a.href);if(!u.searchParams.get('fbclid')){u.searchParams.set('fbclid',f);a.href=u.toString()}}catch(e){}}
+  function all(){document.querySelectorAll('a[href*="pay.cakto.com.br"]').forEach(fix)}
+  all();setTimeout(all,1500);setTimeout(all,4000);
+  document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href*="pay.cakto.com.br"]');if(a)fix(a)},true);
+}catch(e){}})();
+</script>
+</body>
+</html>
